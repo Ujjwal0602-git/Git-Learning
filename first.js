@@ -4,3 +4,6 @@
 //but if the line contains age = 20 ; and balance = 20 ; then there will be conflict becuase both have different meanings
 const button = "Added a button" ;
 console.log(button) ;
+
+const login = "Login page added" ;
+console.log(login) ;
