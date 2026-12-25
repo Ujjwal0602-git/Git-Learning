@@ -20,3 +20,6 @@ console.log(upi) ;
 //Github is a platform to host the program
 
 console.log("latest update") ;
+
+//I am fixing some bug
+console.log("Bug fixed") ;
